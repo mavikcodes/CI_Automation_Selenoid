@@ -35,7 +35,7 @@ public class AccountsPageTest extends BaseTest{
 	
 	@Description("checking open cart Acc page title...")
 	@Severity(SeverityLevel.MINOR)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test
 	public void accPageTitleTest() {
 		Assert.assertEquals(accPage.getAccPageTitle(), HOME_PAGE_TITLE) ;
@@ -43,7 +43,7 @@ public class AccountsPageTest extends BaseTest{
 	
 	@Description("checking open cart acc page url ...")
 	@Severity(SeverityLevel.MINOR)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test
 	public void accPageURLTest() {
 		Assert.assertTrue(accPage.getAccPageURL().contains(HOME_PAGE_FRACTION_URL));
@@ -51,7 +51,7 @@ public class AccountsPageTest extends BaseTest{
 	
 	@Description("checking open cart acc page headers...")
 	@Severity(SeverityLevel.MINOR)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test
 	public void accPageHeadersTest() {
 		List<String> actHeaderList = accPage.getAccPageHeaders();

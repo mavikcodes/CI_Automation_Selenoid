@@ -20,7 +20,7 @@ public class SearchTest extends BaseTest{
 	
 	@Description("Check search feature test...")
 	@Severity(SeverityLevel.MINOR)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test
 	public void searchTest() {
 		searchResultsPage = accPage.doSearch("macbook");

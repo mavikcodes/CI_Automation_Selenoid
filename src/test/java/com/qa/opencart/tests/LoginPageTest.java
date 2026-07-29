@@ -23,7 +23,6 @@ public class LoginPageTest extends BaseTest{
 	
 	@Description("checking open cart login page title...")
 	@Severity(SeverityLevel.MINOR)
-	@Owner("Naveen")
 	@Test(description = "checking login title")
 	public void loginPageTitleTest() {
 		String actTitle = loginPage.getLoginPageTitle();
@@ -33,7 +32,7 @@ public class LoginPageTest extends BaseTest{
 	
 	@Description("checking open cart login page url...")
 	@Severity(SeverityLevel.NORMAL)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test(description = "checking login page url")
 	public void loginPageURLTest() {
 		String actURL = loginPage.getLoginPageURL();
@@ -42,7 +41,7 @@ public class LoginPageTest extends BaseTest{
 	
 	@Description("checking open cart login page has forgot pwd link...")
 	@Severity(SeverityLevel.CRITICAL)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test(description = "forgotPwdLinkExistTest")
 	public void forgotPwdLinkExistTest() {
 		Assert.assertTrue(loginPage.isForgotPwdLinkExist());
@@ -50,7 +49,7 @@ public class LoginPageTest extends BaseTest{
 	
 	@Description("check user is able to login with valid user credentials...")
 	@Severity(SeverityLevel.BLOCKER)
-	@Owner("Naveen")
+	@Owner("Avik")
 	@Test(priority = Short.MAX_VALUE, description = "login with valid credentials")
 	public void doLoginTest() {
 		accPage = loginPage.doLogin(prop.getProperty("username"), prop.getProperty("password"));
